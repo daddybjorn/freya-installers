@@ -1,5 +1,19 @@
 # F.R.E.Y.A.
 
-**F**ilms **R**eady **E**verywhere **Y**ou **A**re. An app that streams your own films from your computer to any phone, tablet or TV.
+**F**ilms **R**eady **E**verywhere **Y**ou **A**re. An app for your own films, on your computer, phone and TV.
 
-It isn't ready yet, so there is nothing to download here for now.
+This is an early version. After the first time, the app says by itself when there is a newer one.
+
+**[Download the newest version](https://github.com/daddybjorn/freya-installers/releases/latest)**
+
+| For | File | How |
+| --- | --- | --- |
+| Windows | `FREYA-setup.exe` | Open it. If Windows warns about an unknown app, choose "More info" and then "Run anyway". |
+| Android phones and TVs | `FREYA.apk` | Open it on the device and allow the installation. Needs Android 7 or later. |
+| Samsung TVs from about 2019 | `FREYA.wgt` | Turn on Developer Mode on the TV, then install the file from a computer with [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung). |
+
+On an LG or another TV, open F.R.E.Y.A. in the TV's browser from a computer that runs it.
+
+Descriptions and pictures come from TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+F.R.E.Y.A. contains work by others, among it Electron (MIT), Python (PSF License), hls.js and Media3 (Apache 2.0), Sofia Sans (SIL Open Font License), and [FFmpeg](https://ffmpeg.org) and [NextLib](https://github.com/anilbeesetti/nextlib) (GPL 3).
