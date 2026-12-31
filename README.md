@@ -4,13 +4,11 @@
 
 This is an early version. After the first time, the app says by itself when there is a newer one.
 
-**[Download the newest version](https://github.com/daddybjorn/freya-installers/releases/latest)**
-
 | For | File | How |
 | --- | --- | --- |
-| Windows | `FREYA-setup.exe` | Open it. If Windows warns about an unknown app, choose "More info" and then "Run anyway". |
-| Android phones and TVs | `FREYA.apk` | Open it on the device and allow the installation. Needs Android 7 or later. |
-| Samsung TVs from about 2019 | `FREYA.wgt` | Turn on Developer Mode on the TV, then install the file from a computer with [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung). |
+| Windows | [Download](https://github.com/daddybjorn/freya-installers/raw/main/apps/FREYA-setup-0.3.1.exe) | Open it. If Windows warns about an unknown app, choose "More info" and then "Run anyway". |
+| Android phones and TVs | [Download](https://github.com/daddybjorn/freya-installers/raw/main/apps/FREYA-0.3.1.apk) | Open it on the device and allow the installation. Needs Android 7 or later. |
+| Samsung TVs from about 2019 | [Download](https://github.com/daddybjorn/freya-installers/raw/main/apps/FREYA-0.3.1.wgt) | Turn on Developer Mode on the TV, then install the file from a computer with [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung). |
 
 On an LG or another TV, open F.R.E.Y.A. in the TV's browser from a computer that runs it.
 
