@@ -1,10 +1,10 @@
 {
  "windows": {
   "small": {
-   "version": "0.7.6",
-   "file": "apps/FREYA-update-0.7.6.exe",
-   "size": 1904955,
-   "sha256": "8c8589f564d0bda8f806427d40f2a703d00d8ef5c73ac483d369cb722e6d0d5f",
+   "version": "0.7.7",
+   "file": "apps/FREYA-update-0.7.7.exe",
+   "size": 1908900,
+   "sha256": "218ac4a792ed02488a6713420e09ae1c9574dc7f24e9bc6982887209c6c73127",
    "base": "64275c03d98079db"
   },
   "whole": {
@@ -16,9 +16,9 @@
   }
  },
  "android": {
-  "version": "0.7.6",
-  "file": "apps/FREYA-0.7.6.apk",
-  "size": 71405182,
-  "sha256": "675748e2b417da6453837075f1d345a5b2f536a3a317037067153451be72f732"
+  "version": "0.7.7",
+  "file": "apps/FREYA-0.7.7.apk",
+  "size": 71416922,
+  "sha256": "5804b7efbaefe3ea8492d7d0f64a2a85bcb34a73696a1ea5093fe3a7290c4333"
  }
 }
